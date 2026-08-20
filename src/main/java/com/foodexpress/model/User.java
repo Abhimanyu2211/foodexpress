@@ -69,6 +69,18 @@ public class User {
     @Column(name = "last_login_time")
     private LocalDateTime lastLoginTime;
 
+    /**
+     * Stores the user's preferred restaurant for personalized recommendations.
+     * Added by Aman (Search module) – Week 3.
+     * Used by SearchService.getRecommendations() to suggest similar restaurants.
+     *
+     * MERGE CONFLICT RESOLVED: Both lastLoginTime (Rahul) and preferredRestaurant (Aman)
+     * were added to the same region of this file on different branches.
+     * Conflict resolved by keeping both fields.
+     */
+    @Column(name = "preferred_restaurant")
+    private String preferredRestaurant;
+
     public enum Role {
         CUSTOMER, ADMIN, RESTAURANT_OWNER
     }
