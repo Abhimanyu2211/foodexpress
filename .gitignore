@@ -53,3 +53,4 @@ surefire-reports/
 # ----- Node (if any frontend) ------------------------------
 node_modules/
 npm-debug.log
+config/payment-config.properties
