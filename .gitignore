@@ -1,0 +1,55 @@
+# ============================================================
+# FoodExpress .gitignore
+# ============================================================
+
+# ----- Sensitive / Secret files (NEVER commit these!) -------
+config/secrets.properties
+config/db-credentials.properties
+*.env
+.env
+.env.local
+.env.production
+api-keys.txt
+credentials.json
+
+# ----- Build output ----------------------------------------
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# ----- Maven -----------------------------------------------
+.mvn/
+mvnw
+mvnw.cmd
+
+# ----- IDE files -------------------------------------------
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+
+# ----- OS generated ----------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Logs ------------------------------------------------
+logs/
+*.log
+*.log.*
+
+# ----- Test output -----------------------------------------
+test-results/
+surefire-reports/
+
+# ----- Node (if any frontend) ------------------------------
+node_modules/
+npm-debug.log
