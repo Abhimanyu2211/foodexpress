@@ -61,6 +61,14 @@ public class User {
     @Column(name = "updated_at")
     private LocalDateTime updatedAt;
 
+    /**
+     * Tracks the last time this user logged in.
+     * Added by Rahul (Login module) – Week 3.
+     * Used by LoginService.updateLastLoginTime() to track user activity.
+     */
+    @Column(name = "last_login_time")
+    private LocalDateTime lastLoginTime;
+
     public enum Role {
         CUSTOMER, ADMIN, RESTAURANT_OWNER
     }
